@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Działalność Nierejestrowana - Pełny Przewodnik</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#f8fafc;
+    --primary:#2563eb;
+    --text:#0f172a;
+    --muted:#64748b;
+    --white:#fff;
+    --border:#e2e8f0;
+    --shadow:0 10px 25px rgba(0,0,0,.08);
+    --radius:14px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:Inter,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+}
+
+.container{
+    width:min(1100px,92%);
+    margin:auto;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:80px 0 40px;
+}
+.hero h1{
+    font-size:clamp(2rem,5vw,3.4rem);
+}
+.hero p{
+    color:var(--muted);
+    max-width:750px;
+    margin:15px auto 0;
+}
+
+/* TABS */
+.tabs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+    margin:40px 0 20px;
+}
+
+.tab-btn{
+    padding:10px 16px;
+    border:1px solid var(--border);
+    background:#fff;
+    border-radius:999px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.tab-btn.active{
+    background:var(--primary);
+    color:#fff;
+}
+
+.tab-content{
+    display:none;
+    background:#fff;
+    padding:30px;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+}
+
+.tab-content.active{
+    display:block;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:18px;
+    margin-top:20px;
+}
+
+.card{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:18px;
+}
+
+/* LISTY */
+ul{
+    padding-left:20px;
+    margin-top:10px;
+}
+li{
+    margin-bottom:8px;
+}
+
+/* FAQ */
+.faq button{
+    width:100%;
+    padding:14px;
+    text-align:left;
+    border:none;
+    background:#f1f5f9;
+    margin-bottom:8px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.answer{
+    display:none;
+    padding:10px 15px 15px;
+    color:var(--muted);
+}
+
+.faq-item.active .answer{
+    display:block;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:var(--muted);
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <div class="container">
+        <h1>Działalność nierejestrowana</h1>
+        <p>
+            Kompletny przewodnik dla osób, które chcą legalnie zarabiać bez zakładania firmy.
+            Dowiedz się jak działa, jakie są limity oraz jakie masz obowiązki.
+        </p>
+    </div>
+</div>
+
+<div class="container">
+
+<!-- TABS -->
+<div class="tabs">
+    <button class="tab-btn active" onclick="openTab('czym')">Czym jest</button>
+    <button class="tab-btn" onclick="openTab('warunki')">Warunki</button>
+    <button class="tab-btn" onclick="openTab('przyklady')">Przykłady</button>
+    <button class="tab-btn" onclick="openTab('zalety')">Zalety i wady</button>
+    <button class="tab-btn" onclick="openTab('obowiazki')">Obowiązki</button>
+    <button class="tab-btn" onclick="openTab('faq')">FAQ</button>
+</div>
+
+<!-- CZYM JEST -->
+<div id="czym" class="tab-content active">
+    <h2>Czym jest działalność nierejestrowana?</h2>
+
+    <p>
+        Działalność nierejestrowana to forma drobnej aktywności zarobkowej, którą możesz prowadzić
+        bez zakładania firmy w CEIDG. Jest to rozwiązanie stworzone dla osób, które chcą
+        przetestować swój pomysł biznesowy lub dorabiać okazjonalnie.
+    </p>
+
+    <p>
+        Nie musisz płacić składek ZUS ani przechodzić przez proces rejestracji firmy.
+        Wystarczy, że nie przekraczasz limitu przychodów i spełniasz warunki ustawowe.
+    </p>
+
+    <div class="grid">
+        <div class="card">
+            ✔ Brak rejestracji w CEIDG
+        </div>
+        <div class="card">
+            ✔ Legalne zarabianie
+        </div>
+        <div class="card">
+            ✔ Prosta forma startu
+        </div>
+    </div>
+</div>
+
+<!-- WARUNKI -->
+<div id="warunki" class="tab-content">
+    <h2>Warunki prowadzenia</h2>
+
+    <p>
+        Aby móc prowadzić działalność nierejestrowaną, musisz spełnić kilka podstawowych warunków.
+        Najważniejszy z nich dotyczy limitu przychodu.
+    </p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>📌 Limit przychodu</h3>
+            <p>
+                Nie możesz przekroczyć 75% minimalnego wynagrodzenia miesięcznie.
+                Po przekroczeniu musisz zarejestrować działalność.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📌 Brak firmy</h3>
+            <p>
+                Nie możesz mieć aktywnej działalności gospodarczej w CEIDG.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📌 Rodzaj działalności</h3>
+            <p>
+                Niektóre branże wymagają koncesji lub zezwoleń i nie mogą być prowadzone w tej formie.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- PRZYKŁADY -->
+<div id="przyklady" class="tab-content">
+    <h2>Przykłady działalności</h2>
+
+    <p>
+        Działalność nierejestrowana sprawdza się w wielu prostych formach zarabiania.
+        Oto najczęstsze przykłady:
+    </p>
+
+    <div class="grid">
+        <div class="card">
+            🎓 korepetycje online lub stacjonarne
+        </div>
+        <div class="card">
+            🛍 sprzedaż rękodzieła (biżuteria, dekoracje)
+        </div>
+        <div class="card">
+            💻 freelancing (grafika, teksty, proste zlecenia)
+        </div>
+        <div class="card">
+            📸 sprzedaż zdjęć lub projektów cyfrowych
+        </div>
+        <div class="card">
+            🍰 domowa sprzedaż wypieków
+        </div>
+        <div class="card">
+            📦 drobny handel online
+        </div>
+    </div>
+</div>
+
+<!-- ZALETY -->
+<div id="zalety" class="tab-content">
+    <h2>Zalety i wady</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>✔ Zalety</h3>
+            <ul>
+                <li>Brak ZUS</li>
+                <li>Brak rejestracji firmy</li>
+                <li>Szybki start działalności</li>
+                <li>Możliwość testowania pomysłów</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>✖ Wady</h3>
+            <ul>
+                <li>Limit przychodu</li>
+                <li>Brak pełnej skalowalności</li>
+                <li>Ograniczenia prawne</li>
+                <li>Konieczność monitorowania limitu</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- OBOWIĄZKI -->
+<div id="obowiazki" class="tab-content">
+    <h2>Obowiązki</h2>
+
+    <p>
+        Mimo uproszczeń, działalność nierejestrowana wymaga przestrzegania kilku zasad.
+    </p>
+
+    <div class="grid">
+        <div class="card">
+            📌 prowadzenie ewidencji sprzedaży
+        </div>
+        <div class="card">
+            📌 wystawianie rachunków na żądanie klienta
+        </div>
+        <div class="card">
+            📌 rozliczenie roczne PIT
+        </div>
+        <div class="card">
+            📌 pilnowanie limitu przychodu
+        </div>
+    </div>
+</div>
+
+<!-- FAQ -->
+<div id="faq" class="tab-content">
+    <h2>FAQ</h2>
+
+    <div class="faq">
+
+        <div class="faq-item">
+            <button onclick="toggle(this)">Czy muszę mieć firmę?</button>
+            <div class="answer">Nie, jeśli spełniasz warunki działalności nierejestrowanej.</div>
+        </div>
+
+        <div class="faq-item">
+            <button onclick="toggle(this)">Co jeśli przekroczę limit?</button>
+            <div class="answer">Musisz zarejestrować działalność gospodarczą.</div>
+        </div>
+
+        <div class="faq-item">
+            <button onclick="toggle(this)">Czy mogę sprzedawać online?</button>
+            <div class="answer">Tak, możesz sprzedawać np. przez Allegro, Etsy lub social media.</div>
+        </div>
+
+    </div>
+</div>
+
+</div>
+
+<footer>
+    © 2026 Działalność nierejestrowana – przewodnik edukacyjny
+</footer>
+
+<script>
+function openTab(id){
+    document.querySelectorAll('.tab-content').forEach(el=>{
+        el.classList.remove('active');
+    });
+    document.querySelectorAll('.tab-btn').forEach(el=>{
+        el.classList.remove('active');
+    });
+
+    document.getElementById(id).classList.add('active');
+    event.target.classList.add('active');
+}
+
+function toggle(btn){
+    btn.parentElement.classList.toggle('active');
+}
+</script>
+
+</body>
+</html>
